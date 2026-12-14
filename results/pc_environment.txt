@@ -1,0 +1,19 @@
+Date: 09-Dec-2026 11:39:46
+GNU Octave: 9.4.0
+Platform: x86_64-pc-linux-gnu
+CPU: 13th Gen Intel(R) Core(TM) i5-13420H
+Logical cores: 1
+Implementation: loop
+Warm-up runs: 1
+Timed runs per configuration: 20
+Timer: tic/toc
+OS: Debian GNU/Linux 13 (trixie)
+Kernel: 6.12.121+deb13-amd64
+CPU affinity: 2
+P-cores / E-cores: 0-7 / 8-11
+Scaling governor: 12 performance;
+Power profile: n/a
+Turbo disabled (no_turbo): 0
+AC power online: 1
+Load average before timing: 0.79 0.70 0.60
+OMP/OpenBLAS threads: 1 / 1
